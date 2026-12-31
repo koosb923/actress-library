@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
-<title>AI 배우 416인</title>
-<meta name="claude:search" content="AI로 만든 가상 여자 배우 204명과 남자 배우 212명의 캐스팅 북. 성별, 타입, 나이대, 급으로 거르고 이름이나 역할로 찾아 얼굴 사진, 키, 설정, 캐릭터 시트를 본다. 얼굴 사진 격자와 주황빛 머리띠로 된 배우 도감, 캐스팅 보드.">
+<title>AI 배우 716인</title>
+<meta name="description" content="AI 가상 배우 716명. 스타 닮은꼴 300명을 이름이나 그룹으로 찾고, 아이돌과 배우를 골라 찜하세요.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
@@ -51,16 +51,18 @@ dt,dd{margin:0;padding:8px 0;border-bottom:1px solid var(--line)}dt{color:var(--
 .wide{overflow-x:auto}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding-block:18px 32px}
 @media(max-width:640px){.info{grid-template-columns:1fr}.info img{max-width:260px}.wide img{width:900px;max-width:none}#count{margin:0;width:100%}.open b{font-size:22px}nav button{padding:0 10px}}
+.portrait{margin:auto;max-width:720px;padding:22px 16px 36px}
+.portrait img{display:block;margin:auto;width:100%;max-height:78dvh;object-fit:contain}
 </style></head><body>
-<header><h1>AI 배우 416인</h1><p>여자 204명, 남자 212명. 악의도시는 역할에 맞춘 새 얼굴 36명, 톱스타상은 남녀 10명씩, 나머지 타입은 나이대마다 4명씩입니다. 얼굴을 누르면 설정과 캐릭터 시트가 열립니다.</p><p><a href="casting.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--bandink);color:var(--band);font-weight:700;text-decoration:none">악의도시 가상 캐스팅 보기</a></p><div class="types" id="sexes" role="group" aria-label="성별"></div><div class="types" id="types" role="group" aria-label="타입"></div></header>
+<header><h1>AI 배우 716인</h1><p>가상 배우 416명과 스타 닮은꼴 300명. 아이돌은 그룹명으로도 찾을 수 있어요.</p><p><a href="casting.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--bandink);color:var(--band);font-weight:700;text-decoration:none">악의도시 가상 캐스팅 보기</a></p><div class="types" id="sexes" role="group" aria-label="성별"></div><div class="types" id="types" role="group" aria-label="타입"></div></header>
 <main><div class="tools">
-<input id="q" type="search" placeholder="이름, 역할, 특징으로 찾기" aria-label="찾기">
+<input id="q" type="search" placeholder="이름, 그룹, 역할, 특징 검색" aria-label="찾기">
 <select id="age" aria-label="나이대"><option value="">모든 나이대</option><option>20대</option><option>30대</option><option>40대</option><option>50대</option><option>60대</option></select>
 <select id="grade" aria-label="급"><option value="">모든 급</option><option>아이돌급</option><option>배우급</option><option>모델급</option><option>일반인급</option></select>
 <select id="sort" aria-label="정렬"><option value="no">타입 순</option><option value="age">나이 어린 순</option><option value="cm">키 큰 순</option></select>
 <button id="only" aria-pressed="false">찜한 배우 <span id="n">0</span></button><button id="copy">찜 목록 복사</button><span id="count" role="status"></span></div>
 <div id="grid"></div><p id="none" hidden>조건에 맞는 배우가 없습니다. 필터를 줄여 보세요.</p></main>
-<footer>모두 AI로 만든 가상 인물입니다. 이름과 설정도 지어낸 것이며 실존 인물과 관계가 없습니다. 찜은 이 브라우저에만 저장됩니다.</footer>
+<footer>모두 AI로 만든 가상 인물입니다. 닮은꼴에 표시한 스타와 그룹 이름은 이미지의 참고 대상입니다. 찜은 이 브라우저에만 저장됩니다.</footer>
 <dialog id="dlg" aria-labelledby="dname"><nav><button id="prev">이전</button><button id="next">다음</button><button id="like" aria-pressed="false">찜하기</button><button id="close">닫기</button></nav><div id="body"></div></dialog>
 <script>
 {
@@ -479,45 +481,358 @@ const A=[{"name": "차이린", "age": 23, "grade": "아이돌급", "cm": 165, "b
 {"name": "홍도겸", "age": 36, "grade": "배우급", "cm": 180, "body": "단단하고 다부진 체형", "face": "선한 얼굴의 단정한 미남, 정직하고 또렷한 눈, 일자로 뻗은 눈썹, 반듯한 코, 깨끗한 흰 피부", "hair": "짧고 단정한 흑발", "roles": "주방장", "voice": "소탈한 중저음", "line": "요리보다 얼굴 때문에 줄 서는 주방장", "type": "악의도시", "sex": "남자", "decade": "30대", "no": 413},
 {"name": "양시혁", "age": 26, "grade": "아이돌급", "cm": 183, "body": "날렵한 운동선수 체형", "face": "반항적인 작은 얼굴, 날카로운 무쌍 눈, 짙은 눈썹, 오뚝한 코, 도톰한 입술, 선명한 턱선", "hair": "이마를 드러낸 흑발 가르마", "roles": "강수의 친구", "voice": "툭툭 던지는 중저음", "line": "말은 거칠어도 제일 먼저 달려오는 친구", "type": "악의도시", "sex": "남자", "decade": "20대", "no": 414},
 {"name": "차윤호", "age": 25, "grade": "아이돌급", "cm": 178, "body": "호리호리하고 탄력 있는 체형", "face": "밝은 인상의 갸름한 얼굴, 반달로 휘는 큰 눈, 부드러운 눈썹, 매끈한 코, 시원하게 웃는 입", "hair": "가볍게 흩날리는 갈색 머리", "roles": "강수의 친구", "voice": "밝고 빠른 중음", "line": "무거운 이야기에 숨 쉴 틈을 주는 친구", "type": "악의도시", "sex": "남자", "decade": "20대", "no": 415},
-{"name": "석이준", "age": 29, "grade": "배우급", "cm": 183, "body": "균형 잡힌 날씬한 체형", "face": "깨끗하고 서늘한 얼굴, 속을 알 수 없는 긴 눈, 곧은 눈썹, 날렵한 코, 옅은 입술", "hair": "이마를 살짝 덮은 흑발", "roles": "동현, 1화에 나오는 남자", "voice": "담담한 중음", "line": "첫 화에 잠깐 나와도 잊히지 않는 얼굴", "type": "악의도시", "sex": "남자", "decade": "20대", "no": 416}];
+{"name": "석이준", "age": 29, "grade": "배우급", "cm": 183, "body": "균형 잡힌 날씬한 체형", "face": "깨끗하고 서늘한 얼굴, 속을 알 수 없는 긴 눈, 곧은 눈썹, 날렵한 코, 옅은 입술", "hair": "이마를 살짝 덮은 흑발", "roles": "동현, 1화에 나오는 남자", "voice": "담담한 중음", "line": "첫 화에 잠깐 나와도 잊히지 않는 얼굴", "type": "악의도시", "sex": "남자", "decade": "20대", "no": 416},
+{"no": 417, "name": "김태희 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김태희"},
+{"no": 418, "name": "손예진 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "손예진"},
+{"no": 419, "name": "전지현 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "전지현"},
+{"no": 420, "name": "이영애 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이영애"},
+{"no": 421, "name": "송혜교 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "송혜교"},
+{"no": 422, "name": "한가인 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "한가인"},
+{"no": 423, "name": "김희선 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김희선"},
+{"no": 424, "name": "심은하 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "심은하"},
+{"no": 425, "name": "고소영 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "고소영"},
+{"no": 426, "name": "이나영 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이나영"},
+{"no": 427, "name": "한지민 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "한지민"},
+{"no": 428, "name": "한효주 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "한효주"},
+{"no": 429, "name": "신민아 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "신민아"},
+{"no": 430, "name": "송지효 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "송지효"},
+{"no": 431, "name": "김사랑 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김사랑"},
+{"no": 432, "name": "하지원 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "하지원"},
+{"no": 433, "name": "김하늘 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김하늘"},
+{"no": 434, "name": "최지우 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "최지우"},
+{"no": 435, "name": "김혜수 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김혜수"},
+{"no": 436, "name": "엄정화 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "엄정화"},
+{"no": 437, "name": "한예슬 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "한예슬"},
+{"no": 438, "name": "성유리 닮은꼴", "sex": "여자", "type": "아이돌", "group": "핑클 Fin.K.L", "reference": "성유리"},
+{"no": 439, "name": "정려원 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "정려원"},
+{"no": 440, "name": "이민정 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이민정"},
+{"no": 441, "name": "이연희 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이연희"},
+{"no": 442, "name": "고아라 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "고아라"},
+{"no": 443, "name": "문채원 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "문채원"},
+{"no": 444, "name": "박민영 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "박민영"},
+{"no": 445, "name": "신세경 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "신세경"},
+{"no": 446, "name": "서지혜 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "서지혜"},
+{"no": 447, "name": "유진(SES) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "에스이에스 S.E.S.", "reference": "유진(SES)"},
+{"no": 448, "name": "김소연 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김소연"},
+{"no": 449, "name": "김현주 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김현주"},
+{"no": 450, "name": "이보영 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이보영"},
+{"no": 451, "name": "수애 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "수애"},
+{"no": 452, "name": "채정안 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "채정안"},
+{"no": 453, "name": "한채영 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "한채영"},
+{"no": 454, "name": "김아중 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김아중"},
+{"no": 455, "name": "박한별 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "박한별"},
+{"no": 456, "name": "남상미 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "남상미"},
+{"no": 457, "name": "전도연 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "전도연"},
+{"no": 458, "name": "공효진 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "공효진"},
+{"no": 459, "name": "배두나 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "배두나"},
+{"no": 460, "name": "임수정 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "임수정"},
+{"no": 461, "name": "강혜정 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "강혜정"},
+{"no": 462, "name": "장나라 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "장나라"},
+{"no": 463, "name": "윤은혜 닮은꼴", "sex": "여자", "type": "아이돌", "group": "베이비복스 Baby V.O.X", "reference": "윤은혜"},
+{"no": 464, "name": "송윤아 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "송윤아"},
+{"no": 465, "name": "김효진 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김효진"},
+{"no": 466, "name": "이요원 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이요원"},
+{"no": 467, "name": "김지원 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김지원"},
+{"no": 468, "name": "박보영 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "박보영"},
+{"no": 469, "name": "박신혜 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "박신혜"},
+{"no": 470, "name": "강소라 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "강소라"},
+{"no": 471, "name": "오연서 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "오연서"},
+{"no": 472, "name": "유인나 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "유인나"},
+{"no": 473, "name": "서현진 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "서현진"},
+{"no": 474, "name": "정유미 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "정유미"},
+{"no": 475, "name": "천우희 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "천우희"},
+{"no": 476, "name": "김태리 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김태리"},
+{"no": 477, "name": "한소희 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "한소희"},
+{"no": 478, "name": "고윤정 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "고윤정"},
+{"no": 479, "name": "김유정 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김유정"},
+{"no": 480, "name": "김소현 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김소현"},
+{"no": 481, "name": "김혜윤 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김혜윤"},
+{"no": 482, "name": "노윤서 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "노윤서"},
+{"no": 483, "name": "신예은 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "신예은"},
+{"no": 484, "name": "고민시 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "고민시"},
+{"no": 485, "name": "채수빈 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "채수빈"},
+{"no": 486, "name": "문가영 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "문가영"},
+{"no": 487, "name": "김세정 닮은꼴", "sex": "여자", "type": "아이돌", "group": "구구단 I.O.I", "reference": "김세정"},
+{"no": 488, "name": "김다미 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김다미"},
+{"no": 489, "name": "박은빈 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "박은빈"},
+{"no": 490, "name": "이세영 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이세영"},
+{"no": 491, "name": "신혜선 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "신혜선"},
+{"no": 492, "name": "박규영 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "박규영"},
+{"no": 493, "name": "이주빈 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이주빈"},
+{"no": 494, "name": "한선화 닮은꼴", "sex": "여자", "type": "아이돌", "group": "시크릿 Secret", "reference": "한선화"},
+{"no": 495, "name": "정은채 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "정은채"},
+{"no": 496, "name": "권나라 닮은꼴", "sex": "여자", "type": "아이돌", "group": "헬로비너스 Hello Venus", "reference": "권나라"},
+{"no": 497, "name": "이청아 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이청아"},
+{"no": 498, "name": "한지혜 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "한지혜"},
+{"no": 499, "name": "이다해 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이다해"},
+{"no": 500, "name": "박수진 닮은꼴", "sex": "여자", "type": "아이돌", "group": "쥬얼리 Jewelry", "reference": "박수진"},
+{"no": 501, "name": "황정음 닮은꼴", "sex": "여자", "type": "아이돌", "group": "슈가 Sugar", "reference": "황정음"},
+{"no": 502, "name": "윤승아 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "윤승아"},
+{"no": 503, "name": "민효린 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "민효린"},
+{"no": 504, "name": "공승연 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "공승연"},
+{"no": 505, "name": "조보아 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "조보아"},
+{"no": 506, "name": "진세연 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "진세연"},
+{"no": 507, "name": "황신혜 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "황신혜"},
+{"no": 508, "name": "김성령 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "김성령"},
+{"no": 509, "name": "이미연 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "이미연"},
+{"no": 510, "name": "채시라 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "채시라"},
+{"no": 511, "name": "오현경 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "오현경"},
+{"no": 512, "name": "최진실 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "최진실"},
+{"no": 513, "name": "강수연 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "강수연"},
+{"no": 514, "name": "정윤희 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "정윤희"},
+{"no": 515, "name": "장미희 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "장미희"},
+{"no": 516, "name": "유지인 닮은꼴", "sex": "여자", "type": "배우", "group": "", "reference": "유지인"},
+{"no": 517, "name": "장동건 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "장동건"},
+{"no": 518, "name": "원빈 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "원빈"},
+{"no": 519, "name": "정우성 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "정우성"},
+{"no": 520, "name": "강동원 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "강동원"},
+{"no": 521, "name": "현빈 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "현빈"},
+{"no": 522, "name": "조인성 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "조인성"},
+{"no": 523, "name": "공유 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "공유"},
+{"no": 524, "name": "이정재 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이정재"},
+{"no": 525, "name": "이병헌 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이병헌"},
+{"no": 526, "name": "소지섭 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "소지섭"},
+{"no": 527, "name": "송승헌 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "송승헌"},
+{"no": 528, "name": "권상우 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "권상우"},
+{"no": 529, "name": "고수 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "고수"},
+{"no": 530, "name": "연우진 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "연우진"},
+{"no": 531, "name": "조승우 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "조승우"},
+{"no": 532, "name": "배용준 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "배용준"},
+{"no": 533, "name": "차승원 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "차승원"},
+{"no": 534, "name": "정준호 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "정준호"},
+{"no": 535, "name": "한재석 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "한재석"},
+{"no": 536, "name": "류시원 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "류시원"},
+{"no": 537, "name": "김민종 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김민종"},
+{"no": 538, "name": "최수종 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "최수종"},
+{"no": 539, "name": "손지창 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "손지창"},
+{"no": 540, "name": "안재욱 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "안재욱"},
+{"no": 541, "name": "차인표 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "차인표"},
+{"no": 542, "name": "김석훈 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김석훈"},
+{"no": 543, "name": "이서진 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이서진"},
+{"no": 544, "name": "지진희 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "지진희"},
+{"no": 545, "name": "감우성 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "감우성"},
+{"no": 546, "name": "박신양 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "박신양"},
+{"no": 547, "name": "장혁 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "장혁"},
+{"no": 548, "name": "지성 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "지성"},
+{"no": 549, "name": "이동욱 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이동욱"},
+{"no": 550, "name": "이준기 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이준기"},
+{"no": 551, "name": "김래원 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김래원"},
+{"no": 552, "name": "조한선 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "조한선"},
+{"no": 553, "name": "김재원 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김재원"},
+{"no": 554, "name": "이동건 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이동건"},
+{"no": 555, "name": "주지훈 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "주지훈"},
+{"no": 556, "name": "김남길 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김남길"},
+{"no": 557, "name": "송중기 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "송중기"},
+{"no": 558, "name": "이민호 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이민호"},
+{"no": 559, "name": "김수현 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김수현"},
+{"no": 560, "name": "박보검 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "박보검"},
+{"no": 561, "name": "박서준 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "박서준"},
+{"no": 562, "name": "지창욱 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "지창욱"},
+{"no": 563, "name": "이종석 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이종석"},
+{"no": 564, "name": "김우빈 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김우빈"},
+{"no": 565, "name": "이승기 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이승기"},
+{"no": 566, "name": "유승호 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "유승호"},
+{"no": 567, "name": "정해인 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "정해인"},
+{"no": 568, "name": "변우석 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "변우석"},
+{"no": 569, "name": "서강준 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "서강준"},
+{"no": 570, "name": "안효섭 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "안효섭"},
+{"no": 571, "name": "송강 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "송강"},
+{"no": 572, "name": "남주혁 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "남주혁"},
+{"no": 573, "name": "김영대 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김영대"},
+{"no": 574, "name": "이재욱 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이재욱"},
+{"no": 575, "name": "황인엽 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "황인엽"},
+{"no": 576, "name": "채종협 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "채종협"},
+{"no": 577, "name": "김선호 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김선호"},
+{"no": 578, "name": "강하늘 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "강하늘"},
+{"no": 579, "name": "이제훈 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이제훈"},
+{"no": 580, "name": "임시완 닮은꼴", "sex": "남자", "type": "아이돌", "group": "제국의아이들 ZE:A", "reference": "임시완"},
+{"no": 581, "name": "이준호 닮은꼴", "sex": "남자", "type": "아이돌", "group": "투피엠 2PM", "reference": "이준호"},
+{"no": 582, "name": "박형식 닮은꼴", "sex": "남자", "type": "아이돌", "group": "제국의아이들 ZE:A", "reference": "박형식"},
+{"no": 583, "name": "도경수 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엑소 EXO", "reference": "도경수"},
+{"no": 584, "name": "옥택연 닮은꼴", "sex": "남자", "type": "아이돌", "group": "투피엠 2PM", "reference": "옥택연"},
+{"no": 585, "name": "최시원 닮은꼴", "sex": "남자", "type": "아이돌", "group": "슈퍼주니어 Super Junior", "reference": "최시원"},
+{"no": 586, "name": "차은우 닮은꼴", "sex": "남자", "type": "아이돌", "group": "아스트로 ASTRO", "reference": "차은우"},
+{"no": 587, "name": "이진욱 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이진욱"},
+{"no": 588, "name": "김지석 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김지석"},
+{"no": 589, "name": "하석진 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "하석진"},
+{"no": 590, "name": "이상윤 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이상윤"},
+{"no": 591, "name": "이상우 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이상우"},
+{"no": 592, "name": "성훈 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "성훈"},
+{"no": 593, "name": "김재욱 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김재욱"},
+{"no": 594, "name": "유연석 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "유연석"},
+{"no": 595, "name": "이광수 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이광수"},
+{"no": 596, "name": "이수혁 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이수혁"},
+{"no": 597, "name": "장기용 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "장기용"},
+{"no": 598, "name": "김영광 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김영광"},
+{"no": 599, "name": "홍종현 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "홍종현"},
+{"no": 600, "name": "안보현 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "안보현"},
+{"no": 601, "name": "우도환 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "우도환"},
+{"no": 602, "name": "양세종 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "양세종"},
+{"no": 603, "name": "장동윤 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "장동윤"},
+{"no": 604, "name": "이도현 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이도현"},
+{"no": 605, "name": "여진구 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "여진구"},
+{"no": 606, "name": "최우식 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "최우식"},
+{"no": 607, "name": "박해진 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "박해진"},
+{"no": 608, "name": "윤계상 닮은꼴", "sex": "남자", "type": "아이돌", "group": "지오디 g.o.d", "reference": "윤계상"},
+{"no": 609, "name": "김범 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김범"},
+{"no": 610, "name": "정일우 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "정일우"},
+{"no": 611, "name": "장근석 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "장근석"},
+{"no": 612, "name": "김현중 닮은꼴", "sex": "남자", "type": "아이돌", "group": "더블에스오공일 SS501", "reference": "김현중"},
+{"no": 613, "name": "최진혁 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "최진혁"},
+{"no": 614, "name": "이준혁 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "이준혁"},
+{"no": 615, "name": "주원 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "주원"},
+{"no": 616, "name": "김강우 닮은꼴", "sex": "남자", "type": "배우", "group": "", "reference": "김강우"},
+{"no": 617, "name": "카리나 닮은꼴", "sex": "여자", "type": "아이돌", "group": "에스파 aespa", "reference": "카리나"},
+{"no": 618, "name": "윈터 닮은꼴", "sex": "여자", "type": "아이돌", "group": "에스파 aespa", "reference": "윈터"},
+{"no": 619, "name": "장원영 닮은꼴", "sex": "여자", "type": "아이돌", "group": "아이브 IVE", "reference": "장원영"},
+{"no": 620, "name": "안유진 닮은꼴", "sex": "여자", "type": "아이돌", "group": "아이브 IVE", "reference": "안유진"},
+{"no": 621, "name": "리즈(IVE) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "아이브 IVE", "reference": "리즈(IVE)"},
+{"no": 622, "name": "이서(IVE) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "아이브 IVE", "reference": "이서(IVE)"},
+{"no": 623, "name": "설윤 닮은꼴", "sex": "여자", "type": "아이돌", "group": "엔믹스 NMIXX", "reference": "설윤"},
+{"no": 624, "name": "해린 닮은꼴", "sex": "여자", "type": "아이돌", "group": "뉴진스 NewJeans", "reference": "해린"},
+{"no": 625, "name": "민지(NewJeans) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "뉴진스 NewJeans", "reference": "민지(NewJeans)"},
+{"no": 626, "name": "하니(NewJeans) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "뉴진스 NewJeans", "reference": "하니(NewJeans)"},
+{"no": 627, "name": "수지 닮은꼴", "sex": "여자", "type": "아이돌", "group": "미쓰에이 miss A", "reference": "수지"},
+{"no": 628, "name": "윤아 닮은꼴", "sex": "여자", "type": "아이돌", "group": "소녀시대 Girls’ Generation", "reference": "윤아"},
+{"no": 629, "name": "아이유 닮은꼴", "sex": "여자", "type": "가수", "group": "", "reference": "아이유"},
+{"no": 630, "name": "아이린 닮은꼴", "sex": "여자", "type": "아이돌", "group": "레드벨벳 Red Velvet", "reference": "아이린"},
+{"no": 631, "name": "지수(BLACKPINK) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "블랙핑크 BLACKPINK", "reference": "지수(BLACKPINK)"},
+{"no": 632, "name": "제니 닮은꼴", "sex": "여자", "type": "아이돌", "group": "블랙핑크 BLACKPINK", "reference": "제니"},
+{"no": 633, "name": "로제 닮은꼴", "sex": "여자", "type": "아이돌", "group": "블랙핑크 BLACKPINK", "reference": "로제"},
+{"no": 634, "name": "나연 닮은꼴", "sex": "여자", "type": "아이돌", "group": "트와이스 TWICE", "reference": "나연"},
+{"no": 635, "name": "정연 닮은꼴", "sex": "여자", "type": "아이돌", "group": "트와이스 TWICE", "reference": "정연"},
+{"no": 636, "name": "지효 닮은꼴", "sex": "여자", "type": "아이돌", "group": "트와이스 TWICE", "reference": "지효"},
+{"no": 637, "name": "사나 닮은꼴", "sex": "여자", "type": "아이돌", "group": "트와이스 TWICE", "reference": "사나"},
+{"no": 638, "name": "미나(TWICE) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "트와이스 TWICE", "reference": "미나(TWICE)"},
+{"no": 639, "name": "쯔위 닮은꼴", "sex": "여자", "type": "아이돌", "group": "트와이스 TWICE", "reference": "쯔위"},
+{"no": 640, "name": "모모 닮은꼴", "sex": "여자", "type": "아이돌", "group": "트와이스 TWICE", "reference": "모모"},
+{"no": 641, "name": "예지(ITZY) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "있지 ITZY", "reference": "예지(ITZY)"},
+{"no": 642, "name": "유나(ITZY) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "있지 ITZY", "reference": "유나(ITZY)"},
+{"no": 643, "name": "류진(ITZY) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "있지 ITZY", "reference": "류진(ITZY)"},
+{"no": 644, "name": "채령 닮은꼴", "sex": "여자", "type": "아이돌", "group": "있지 ITZY", "reference": "채령"},
+{"no": 645, "name": "리아(ITZY) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "있지 ITZY", "reference": "리아(ITZY)"},
+{"no": 646, "name": "김채원 닮은꼴", "sex": "여자", "type": "아이돌", "group": "르세라핌 LE SSERAFIM", "reference": "김채원"},
+{"no": 647, "name": "카즈하 닮은꼴", "sex": "여자", "type": "아이돌", "group": "르세라핌 LE SSERAFIM", "reference": "카즈하"},
+{"no": 648, "name": "허윤진 닮은꼴", "sex": "여자", "type": "아이돌", "group": "르세라핌 LE SSERAFIM", "reference": "허윤진"},
+{"no": 649, "name": "사쿠라 닮은꼴", "sex": "여자", "type": "아이돌", "group": "르세라핌 LE SSERAFIM", "reference": "사쿠라"},
+{"no": 650, "name": "미연 닮은꼴", "sex": "여자", "type": "아이돌", "group": "아이들 i-dle", "reference": "미연"},
+{"no": 651, "name": "우기 닮은꼴", "sex": "여자", "type": "아이돌", "group": "아이들 i-dle", "reference": "우기"},
+{"no": 652, "name": "슈화 닮은꼴", "sex": "여자", "type": "아이돌", "group": "아이들 i-dle", "reference": "슈화"},
+{"no": 653, "name": "조이(RedVelvet) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "레드벨벳 Red Velvet", "reference": "조이(RedVelvet)"},
+{"no": 654, "name": "슬기 닮은꼴", "sex": "여자", "type": "아이돌", "group": "레드벨벳 Red Velvet", "reference": "슬기"},
+{"no": 655, "name": "크리스탈 닮은꼴", "sex": "여자", "type": "아이돌", "group": "에프엑스 f(x)", "reference": "크리스탈"},
+{"no": 656, "name": "설리 닮은꼴", "sex": "여자", "type": "아이돌", "group": "에프엑스 f(x)", "reference": "설리"},
+{"no": 657, "name": "이효리 닮은꼴", "sex": "여자", "type": "아이돌", "group": "핑클 Fin.K.L", "reference": "이효리"},
+{"no": 658, "name": "이진(핑클) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "핑클 Fin.K.L", "reference": "이진(핑클)"},
+{"no": 659, "name": "간미연 닮은꼴", "sex": "여자", "type": "아이돌", "group": "베이비복스 Baby V.O.X", "reference": "간미연"},
+{"no": 660, "name": "심은진 닮은꼴", "sex": "여자", "type": "아이돌", "group": "베이비복스 Baby V.O.X", "reference": "심은진"},
+{"no": 661, "name": "바다(SES) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "에스이에스 S.E.S.", "reference": "바다(SES)"},
+{"no": 662, "name": "보아 닮은꼴", "sex": "여자", "type": "가수", "group": "", "reference": "보아"},
+{"no": 663, "name": "태연 닮은꼴", "sex": "여자", "type": "아이돌", "group": "소녀시대 Girls’ Generation", "reference": "태연"},
+{"no": 664, "name": "티파니 닮은꼴", "sex": "여자", "type": "아이돌", "group": "소녀시대 Girls’ Generation", "reference": "티파니"},
+{"no": 665, "name": "유리(소녀시대) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "소녀시대 Girls’ Generation", "reference": "유리(소녀시대)"},
+{"no": 666, "name": "서현 닮은꼴", "sex": "여자", "type": "아이돌", "group": "소녀시대 Girls’ Generation", "reference": "서현"},
+{"no": 667, "name": "구하라 닮은꼴", "sex": "여자", "type": "아이돌", "group": "카라 KARA", "reference": "구하라"},
+{"no": 668, "name": "강지영 닮은꼴", "sex": "여자", "type": "아이돌", "group": "카라 KARA", "reference": "강지영"},
+{"no": 669, "name": "나나(애프터스쿨) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "애프터스쿨 After School", "reference": "나나(애프터스쿨)"},
+{"no": 670, "name": "유이 닮은꼴", "sex": "여자", "type": "아이돌", "group": "애프터스쿨 After School", "reference": "유이"},
+{"no": 671, "name": "설현 닮은꼴", "sex": "여자", "type": "아이돌", "group": "에이오에이 AOA", "reference": "설현"},
+{"no": 672, "name": "하니(EXID) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "이엑스아이디 EXID", "reference": "하니(EXID)"},
+{"no": 673, "name": "손나은 닮은꼴", "sex": "여자", "type": "아이돌", "group": "에이핑크 Apink", "reference": "손나은"},
+{"no": 674, "name": "경리(나인뮤지스) 닮은꼴", "sex": "여자", "type": "아이돌", "group": "나인뮤지스 9MUSES", "reference": "경리(나인뮤지스)"},
+{"no": 675, "name": "장윤주 닮은꼴", "sex": "여자", "type": "모델", "group": "", "reference": "장윤주"},
+{"no": 676, "name": "한혜진(모델) 닮은꼴", "sex": "여자", "type": "모델", "group": "", "reference": "한혜진(모델)"},
+{"no": 677, "name": "뷔 닮은꼴", "sex": "남자", "type": "아이돌", "group": "방탄소년단 BTS", "reference": "뷔"},
+{"no": 678, "name": "정국 닮은꼴", "sex": "남자", "type": "아이돌", "group": "방탄소년단 BTS", "reference": "정국"},
+{"no": 679, "name": "진(BTS) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "방탄소년단 BTS", "reference": "진(BTS)"},
+{"no": 680, "name": "지민(BTS) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "방탄소년단 BTS", "reference": "지민(BTS)"},
+{"no": 681, "name": "재현(NCT) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엔시티 NCT", "reference": "재현(NCT)"},
+{"no": 682, "name": "태용 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엔시티 NCT", "reference": "태용"},
+{"no": 683, "name": "정우(NCT) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엔시티 NCT", "reference": "정우(NCT)"},
+{"no": 684, "name": "재민 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엔시티 NCT", "reference": "재민"},
+{"no": 685, "name": "제노 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엔시티 NCT", "reference": "제노"},
+{"no": 686, "name": "성찬 닮은꼴", "sex": "남자", "type": "아이돌", "group": "라이즈 RIIZE", "reference": "성찬"},
+{"no": 687, "name": "원빈(RIIZE) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "라이즈 RIIZE", "reference": "원빈(RIIZE)"},
+{"no": 688, "name": "은석 닮은꼴", "sex": "남자", "type": "아이돌", "group": "라이즈 RIIZE", "reference": "은석"},
+{"no": 689, "name": "소희(RIIZE) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "라이즈 RIIZE", "reference": "소희(RIIZE)"},
+{"no": 690, "name": "수빈(TXT) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "투모로우바이투게더 TXT", "reference": "수빈(TXT)"},
+{"no": 691, "name": "연준 닮은꼴", "sex": "남자", "type": "아이돌", "group": "투모로우바이투게더 TXT", "reference": "연준"},
+{"no": 692, "name": "범규 닮은꼴", "sex": "남자", "type": "아이돌", "group": "투모로우바이투게더 TXT", "reference": "범규"},
+{"no": 693, "name": "성훈(ENHYPEN) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엔하이픈 ENHYPEN", "reference": "성훈(ENHYPEN)"},
+{"no": 694, "name": "희승 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엔하이픈 ENHYPEN", "reference": "희승"},
+{"no": 695, "name": "선우(ENHYPEN) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엔하이픈 ENHYPEN", "reference": "선우(ENHYPEN)"},
+{"no": 696, "name": "주연(더보이즈) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "더보이즈 THE BOYZ", "reference": "주연(더보이즈)"},
+{"no": 697, "name": "민규(세븐틴) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "세븐틴 SEVENTEEN", "reference": "민규(세븐틴)"},
+{"no": 698, "name": "정한 닮은꼴", "sex": "남자", "type": "아이돌", "group": "세븐틴 SEVENTEEN", "reference": "정한"},
+{"no": 699, "name": "원우 닮은꼴", "sex": "남자", "type": "아이돌", "group": "세븐틴 SEVENTEEN", "reference": "원우"},
+{"no": 700, "name": "버논 닮은꼴", "sex": "남자", "type": "아이돌", "group": "세븐틴 SEVENTEEN", "reference": "버논"},
+{"no": 701, "name": "현진(StrayKids) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "스트레이 키즈 Stray Kids", "reference": "현진(StrayKids)"},
+{"no": 702, "name": "필릭스 닮은꼴", "sex": "남자", "type": "아이돌", "group": "스트레이 키즈 Stray Kids", "reference": "필릭스"},
+{"no": 703, "name": "리노 닮은꼴", "sex": "남자", "type": "아이돌", "group": "스트레이 키즈 Stray Kids", "reference": "리노"},
+{"no": 704, "name": "수호(EXO) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엑소 EXO", "reference": "수호(EXO)"},
+{"no": 705, "name": "세훈(EXO) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엑소 EXO", "reference": "세훈(EXO)"},
+{"no": 706, "name": "카이(EXO) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "엑소 EXO", "reference": "카이(EXO)"},
+{"no": 707, "name": "김재중 닮은꼴", "sex": "남자", "type": "아이돌", "group": "동방신기 TVXQ", "reference": "김재중"},
+{"no": 708, "name": "정윤호 닮은꼴", "sex": "남자", "type": "아이돌", "group": "동방신기 TVXQ", "reference": "정윤호"},
+{"no": 709, "name": "최강창민 닮은꼴", "sex": "남자", "type": "아이돌", "group": "동방신기 TVXQ", "reference": "최강창민"},
+{"no": 710, "name": "민호(SHINee) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "샤이니 SHINee", "reference": "민호(SHINee)"},
+{"no": 711, "name": "태민 닮은꼴", "sex": "남자", "type": "아이돌", "group": "샤이니 SHINee", "reference": "태민"},
+{"no": 712, "name": "엘(김명수) 닮은꼴", "sex": "남자", "type": "아이돌", "group": "인피니트 INFINITE", "reference": "엘(김명수)"},
+{"no": 713, "name": "김희철 닮은꼴", "sex": "남자", "type": "아이돌", "group": "슈퍼주니어 Super Junior", "reference": "김희철"},
+{"no": 714, "name": "은지원 닮은꼴", "sex": "남자", "type": "아이돌", "group": "젝스키스 SECHSKIES", "reference": "은지원"},
+{"no": 715, "name": "강타 닮은꼴", "sex": "남자", "type": "아이돌", "group": "에이치오티 H.O.T.", "reference": "강타"},
+{"no": 716, "name": "비(정지훈) 닮은꼴", "sex": "남자", "type": "가수", "group": "", "reference": "비(정지훈)"}];
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-const T=[...new Set(A.map(a=>a.type))],B=a=>a.type==='악의도시'?3:a.type==='톱스타상'?2:a.type==='초미모'?1:0;
-A.sort((x,y)=>B(y)-B(x)||(x.sex===y.sex?0:x.sex==='여자'?-1:1)||T.indexOf(x.type)-T.indexOf(y.type)||x.decade.localeCompare(y.decade)||x.no-y.no).forEach((a,i)=>a.ord=i);
+const T=[...new Set(A.map(a=>a.type))],B=a=>a.reference?4:a.type==='악의도시'?3:a.type==='톱스타상'?2:a.type==='초미모'?1:0;
+A.sort((x,y)=>B(y)-B(x)||(x.sex===y.sex?0:x.sex==='여자'?-1:1)||T.indexOf(x.type)-T.indexOf(y.type)||(x.decade||'').localeCompare(y.decade||'')||x.no-y.no).forEach((a,i)=>a.ord=i);
 const sexes=['','여자','남자'],F=['q','age','grade','sort'];
 let picks=new Set(get('actress.picks',[])),st=get('actress.view',{}),sex=sexes.includes(st.sex)?st.sex:'',type=st.type||'',only=false,list=[],cur=0;
 for(const k of F)if(st[k])$(k).value=st[k];
 const src=(k,a)=>`${k}/${String(a.no).padStart(2,'0')}.jpg`;
 const heart='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/></svg>';
-const typesOf=()=>['',...new Set(A.filter(a=>!sex||a.sex===sex).map(a=>a.type))];
+const allStars='스타 닮은꼴';
+const typesOf=()=>['',allStars,...new Set(A.filter(a=>!sex||a.sex===sex).map(a=>a.type))];
+const details=a=>a.reference?[a.sex,a.type,a.group].filter(Boolean).join(' · '):[a.sex,a.age+'세',a.cm+'cm',a.type,a.grade].join(', ');
+const normalize=s=>s.normalize('NFC').toLowerCase().replace(/\s/g,'');
+function openCategory(){
+  const selected={idols:'아이돌',stars:allStars}[location.hash.slice(1)];
+  if(!selected)return;
+  sex='';type=selected;only=false;
+  for(const k of F)$(k).value=k==='sort'?'no':'';
+  draw();
+}
+window.addEventListener('hashchange',openCategory);
 function draw(){
   const types=typesOf();if(!types.includes(type))type='';
   const q=$('q').value.trim().split(/\s+/).filter(Boolean),s=$('sort').value;
-  list=A.filter(a=>(!sex||a.sex===sex)&&(!type||a.type===type)&&(!$('age').value||a.decade===$('age').value)&&(!$('grade').value||a.grade===$('grade').value)&&(!only||picks.has(a.name))&&q.every(w=>Object.values(a).join(' ').includes(w)));
-  list.sort((x,y)=>s==='age'?x.age-y.age:s==='cm'?y.cm-x.cm:x.ord-y.ord);
+  list=A.filter(a=>(!sex||a.sex===sex)&&(!type||a.type===type||(type===allStars&&a.reference))&&(!$('age').value||a.decade===$('age').value)&&(!$('grade').value||a.grade===$('grade').value)&&(!only||picks.has(a.name))&&q.every(w=>normalize(Object.values(a).join(' ')).includes(normalize(w))));
+  list.sort((x,y)=>s==='age'?(x.age??Infinity)-(y.age??Infinity):s==='cm'?(y.cm??0)-(x.cm??0):x.ord-y.ord);
   $('sexes').innerHTML=sexes.map(t=>`<button data-t="${t}" aria-pressed="${t===sex}">${t||'모두'}</button>`).join('');
   $('types').innerHTML=types.map(t=>`<button data-t="${esc(t)}" aria-pressed="${t===type}">${esc(t||'모든 타입')}</button>`).join('');
-  $('grid').innerHTML=list.map((a,i)=>`<div class="card"><button class="open" data-i="${i}"><img loading="lazy" src="${src('face',a)}" alt="${esc(a.name)} 얼굴"><b>${esc(a.name)}</b><span>${esc(a.sex)}, ${a.age}세, ${a.cm}cm</span><span>${esc(a.type)} · ${esc(a.grade)}</span></button><button class="star" data-p="${esc(a.name)}" aria-pressed="${picks.has(a.name)}" aria-label="${esc(a.name)} 찜하기">${heart}</button></div>`).join('');
+  $('grid').innerHTML=list.map((a,i)=>`<div class="card"><button class="open" data-i="${i}"><img loading="lazy" src="${src('face',a)}" alt="${esc(a.name)} 얼굴"><b>${esc(a.name)}</b>${a.reference?`<span>${esc(a.sex)} · ${esc(a.type)}</span><span>${esc(a.group||'스타 닮은꼴')}</span>`:`<span>${esc(a.sex)}, ${a.age}세, ${a.cm}cm</span><span>${esc(a.type)} · ${esc(a.grade)}</span>`}</button><button class="star" data-p="${esc(a.name)}" aria-pressed="${picks.has(a.name)}" aria-label="${esc(a.name)} 찜하기">${heart}</button></div>`).join('');
   $('none').hidden=!!list.length;$('count').textContent=list.length+'명';$('n').textContent=picks.size;$('only').setAttribute('aria-pressed',only);
   put('actress.view',{sex,type,...Object.fromEntries(F.map(k=>[k,$(k).value]))});
 }
 function pick(n){picks.has(n)?picks.delete(n):picks.add(n);put('actress.picks',[...picks])}
 function show(i){
   cur=(i+list.length)%list.length;const a=list[cur];
-  $('body').innerHTML=`<div class="info"><img src="${src('face',a)}" alt="${esc(a.name)} 얼굴"><div><h2 id="dname">${esc(a.name)}</h2><p class="say">${esc(a.line)}</p><dl>${[['성별',a.sex],['나이',a.age+'세'],['키',a.cm+'cm'],['타입',a.type],['급',a.grade],['체형',a.body],['얼굴',a.face],['머리',a.hair],['목소리',a.voice],['어울리는 역할',a.roles]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div></div><div class="sheet"><h3>캐릭터 시트</h3><div class="wide" tabindex="0" role="region" aria-label="캐릭터 시트"><img src="${src('sheet',a)}" alt="${esc(a.name)} 캐릭터 시트: 전신 5방향과 얼굴 8칸" width="2000" height="1333" style="height:auto"></div></div>`;
+  if(a.reference){
+    $('body').innerHTML=`<div class="portrait"><h2 id="dname">${esc(a.name)}</h2><p>${esc(details(a))} · AI 가상 인물</p><img src="${src('face',a)}" alt="${esc(a.name)}"></div>`;
+  }else $('body').innerHTML=`<div class="info"><img src="${src('face',a)}" alt="${esc(a.name)} 얼굴"><div><h2 id="dname">${esc(a.name)}</h2><p class="say">${esc(a.line)}</p><dl>${[['성별',a.sex],['나이',a.age+'세'],['키',a.cm+'cm'],['타입',a.type],['급',a.grade],['체형',a.body],['얼굴',a.face],['머리',a.hair],['목소리',a.voice],['어울리는 역할',a.roles]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div></div><div class="sheet"><h3>캐릭터 시트</h3><div class="wide" tabindex="0" role="region" aria-label="캐릭터 시트"><img src="${src('sheet',a)}" alt="${esc(a.name)} 캐릭터 시트: 전신 5방향과 얼굴 8칸" width="2000" height="1333" style="height:auto"></div></div>`;
   liked();if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0;
 }
 function liked(){const on=picks.has(list[cur].name);$('like').setAttribute('aria-pressed',on);$('like').textContent=on?'찜 해제':'찜하기'}
 $('sexes').onclick=e=>{const b=e.target.closest('button');if(b){sex=b.dataset.t;draw();$('sexes').querySelector('[aria-pressed=true]').focus()}};
-$('types').onclick=e=>{const b=e.target.closest('button');if(b){type=b.dataset.t;draw();$('types').querySelector('[aria-pressed=true]').focus()}};
+$('types').onclick=e=>{const b=e.target.closest('button');if(b){type=b.dataset.t;history.replaceState(null,'',location.pathname+location.search);draw();$('types').querySelector('[aria-pressed=true]').focus()}};
 $('grid').onclick=e=>{const s=e.target.closest('.star'),o=e.target.closest('.open');if(s){pick(s.dataset.p);if(only)draw();else{s.setAttribute('aria-pressed',picks.has(s.dataset.p));$('n').textContent=picks.size}}else if(o)show(+o.dataset.i)};
 for(const k of F)$(k).addEventListener('input',draw);
 $('only').onclick=()=>{only=!only;draw()};
-$('copy').onclick=async()=>{const t=A.filter(a=>picks.has(a.name)).map(a=>`${a.name} (${a.sex}, ${a.age}세, ${a.cm}cm, ${a.type}, ${a.grade})`).join('\n');let m='복사했습니다';if(!t)m='찜한 배우가 없습니다';else try{await navigator.clipboard.writeText(t)}catch{m='복사하지 못했습니다'}$('copy').textContent=m;setTimeout(()=>$('copy').textContent='찜 목록 복사',1600)};
+$('copy').onclick=async()=>{const t=A.filter(a=>picks.has(a.name)).map(a=>`${a.name} (${details(a)})`).join('\n');let m='복사했습니다';if(!t)m='찜한 배우가 없습니다';else try{await navigator.clipboard.writeText(t)}catch{m='복사하지 못했습니다'}$('copy').textContent=m;setTimeout(()=>$('copy').textContent='찜 목록 복사',1600)};
 $('prev').onclick=()=>show(cur-1);$('next').onclick=()=>show(cur+1);$('close').onclick=()=>$('dlg').close();
 $('like').onclick=()=>{pick(list[cur].name);liked()};
 $('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};$('dlg').onclose=()=>{const n=list[cur]?.no;draw();const i=list.findIndex(a=>a.no===n);$('grid').querySelector(`[data-i="${i}"]`)?.focus()};
 $('dlg').onkeydown=e=>{if(e.target.closest('.wide'))return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)};
-draw();
+if(['#stars','#idols'].includes(location.hash))openCategory();else draw();
 }
 </script></body></html>
